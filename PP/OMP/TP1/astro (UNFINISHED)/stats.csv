@@ -1,0 +1,10 @@
+schedule, threads, bs, time
+
+static, 1, 1, static, 2, 1, static, 4, 1, static, 8, 1, 
+static, 1, 16, static, 2, 16, static, 4, 16, static, 8, 16, 
+static, 1, 1024, static, 2, 1024, static, 4, 1024, static, 8, 1024, 
+static, 1, 4096, static, 2, 4096, static, 4, 4096, static, 8, 4096, 
+dynamic, 1, 1, dynamic, 2, 1, dynamic, 4, 1, dynamic, 8, 1, 
+dynamic, 1, 16, dynamic, 2, 16, dynamic, 4, 16, dynamic, 8, 16, 
+dynamic, 1, 1024, dynamic, 2, 1024, dynamic, 4, 1024, dynamic, 8, 1024, 
+dynamic, 1, 4096, dynamic, 2, 4096, dynamic, 4, 4096, dynamic, 8, 4096, 
